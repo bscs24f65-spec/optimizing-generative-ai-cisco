@@ -9,4 +9,4 @@ Hi, I'm Rabia Ashraf. This repository highlights my completion of **Optimizing G
 - Basics of how AI connects to apps using APIs
 
 ## Files
-- `certificate.pdf` – Course completion certificate
+- `[certificate.pdf](https://www.netacad.com/certificates/?issuanceId=fb115ae9-faa0-4afc-a2d9-e3b82e7cb1a4)` – Course completion certificate
